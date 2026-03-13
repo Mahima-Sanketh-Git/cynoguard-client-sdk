@@ -13,8 +13,8 @@ export default defineConfig({
     build:{
         lib:{
             entry:"./src/v1/bot-management.ts",
-            name:"Cynoguard",
-            fileName:"v1",
+            name:"CynoShield",
+            fileName: () => `v1/bot-management.js`,
             formats:["iife"],
         },
         outDir:"dist",

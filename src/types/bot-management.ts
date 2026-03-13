@@ -1,5 +1,6 @@
 export interface BotSignals {
   ua: string;
+  sessionId:string,
   webdriver: boolean;
   languages: readonly string[];
   platform: string;

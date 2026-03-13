@@ -1,0 +1,19 @@
+{
+  "headers": [
+    {
+      "source": "/v1/(.*)", 
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Content-Type", "value": "application/javascript" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { 
+      "source": "/v1/cyno-shield.js", 
+      "destination": "/v1/bot-management.js" 
+    }
+  ]
+}

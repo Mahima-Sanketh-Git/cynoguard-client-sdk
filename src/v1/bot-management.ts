@@ -34,11 +34,11 @@ import type { BotSignals } from "../types/bot-management";
             };
         const config ={
             apiKey: scriptTag.dataset.apiKey,
-            API_URL_VERIFY_HUMAN : "http://127.0.0.1:4000/api/v1/bot-detection/verify",
-            API_URL_VERIFY_CHALLENGE : "http://127.0.0.1:4000/api/v1/verify-challenge",
+            API_URL_VERIFY_HUMAN : "https://api.cynoguard.com/api/v1/bot-detection/verify",
+            API_URL_VERIFY_CHALLENGE : "https://api.cynoguard.com/api/v1/verify-challenge",
             CHALLANGE_URL : "https://verify.cynoguard.com/h/verify",
-            API_URL_VERIFY_SESSION_TOKEN:"http://127.0.0.1:4000/api/v1/verify-session",
-            API_URL_RETAKE_CHALLENGE:"http://127.0.0.1:4000/api/v1/retake-challenge"
+            API_URL_VERIFY_SESSION_TOKEN:"https://api.cynoguard.com/api/v1/verify-session",
+            API_URL_RETAKE_CHALLENGE:"https://api.cynoguard.com/api/v1/retake-challenge"
         }
 
         const getCanvasFingerprint = ()=>{
